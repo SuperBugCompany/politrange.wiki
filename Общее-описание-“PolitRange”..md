@@ -1,0 +1,1 @@
+Комплекс программ “PolitRange” в дальнейшем **«PR»**,был создан в рамках стажировки выпускниками “GeekBrains” [http://geekbrains.ru/](http://geekbrains.ru/)
