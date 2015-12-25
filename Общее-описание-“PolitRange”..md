@@ -10,4 +10,4 @@ PR состоит из трех основных частей:
 
 * серверная часть  или поставщик данных –  веб-сервис ([ссылка] (https://github.com/SuperBugCompany/politrange.webapi/releases/download/v0.1.3/SuperBug.Politrange.WebApi-v.0.1.3.zip) для скачивания) и краулер ([ссылка] (https://github.com/SuperBugCompany/politrange.webapi/releases/download/v0.1.3/SuperBug.Politrange.Crawler-v0.1.3.zip) для скачивания);
 * административная часть ([ссылка] (https://github.com/SuperBugCompany/politrange/releases/download/Admintool3/SetupPolitRangeAdminTool.zip) для скачивания);
-* аналитическая часть ([ссылка] (https://github.com/SuperBugCompany/politrange/releases/download/Android0.1/PolitRange.zip);
+* аналитическая часть ([ссылка] (https://github.com/SuperBugCompany/politrange/releases/download/Android0.1/PolitRange.zip)для скачивания);
