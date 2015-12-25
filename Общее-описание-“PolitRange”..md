@@ -21,3 +21,7 @@ PR состоит из трех основных частей:
 *  справочник сайтов **«СС»**.
 
 Первым заполняется **"СЛ"**, далее справочник сайтов. Записи в справочник  **"КС"**вносятся на основе **"СЛ"**. Приведем на следующей странице примеры заполнения:
+1.справочник личности
+![справочник личности](https://github.com/SuperBugCompany/politrange/blob/master/admintool/screenshots/scr01.jpg)
+2.справочник сайты
+![справочник сайты](https://github.com/SuperBugCompany/politrange/blob/master/admintool/screenshots/scr06.jpg)
